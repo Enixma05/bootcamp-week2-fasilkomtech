@@ -1,0 +1,158 @@
+<!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Basics</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Javascript Basics</h1>
+        <p id="intro">A simple page to practice HTML, CSS, and JavaScript</p>
+        <button id="darkMode">Mode Ireng</button>
+    </header>
+
+    <main>
+        <section>
+            <h2>My First Section</h2>
+            <p>This is where you can experiment with JavaScript. Open the console (F12 > Console) to test your</p>
+        </section>
+
+        <section>
+            <h2>Placeholder Content</h2>
+            <button>click me</button>
+            <p>Add your HTML elements here to manipulate later with JavaScript .</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created for JavaScript practice - @ 2025</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body> -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ifad</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Fad'Space</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero/Profile Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-image">
+                <img src="assets/Profile-picture.png" alt="Profile Picture">
+            </div>
+            <h1 class="hero-title" id="greeting">Selamat Datang!</h1>
+            <p class="hero-tagline">Orang biasa yang sedang mencoba menjadi lebih baik setiap harinya</p>
+            <a href="#contact" class="cta-button">Yuk kenalan lebih dekat!</a>
+        </div>
+        <div class="hero-background">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    Halo! Saya adalah seorang mahasiswa teknik informatika yang tertarik dengan dunia teknologi terutama di bidang Artificial Intelligence (AI). 
+                    Saya memiliki passion yang besar untuk belajar hal-hal baru dan terus mengembangkan kemampuan saya 
+                    dalam bidang pemrograman.
+                </p>
+                <div class="interests">
+                    <h3>Hobi & Minat Saya:</h3>
+                    <ul class="interests-list">
+                        <li>💻 Eksplore Teknologi Terbaru</li>
+                        <li>🎞️ Menonton Film</li>
+                        <li>🎌 Menikmati Manga & Anime</li>
+                        <li>🎮 Gaming</li>
+                        <li>📸 Fotografi</li>
+                        <li>🎧 Mendengarkan Musik</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Interests</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">📸</div>
+                    <h3 class="skill-title">Photography</h3>
+                    <p class="skill-description">Fotografer yang mengabadikan momen di jalan</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🧠</div>
+                    <h3 class="skill-title">AI</h3>
+                    <p class="skill-description">Membangun model machine learning untuk prediksi dan klasifikasi</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <h3 class="skill-title">Problem Solving</h3>
+                    <p class="skill-description">Kemampuan analisis dan pemecahan masalah dengan pendekatan logis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+            <p class="contact-subtitle">Mari terhubung dan berkolaborasi!</p>
+            <div class="contact-methods">
+                <a href="https://www.instagram.com/fad.san" target="_blank" class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h3>Instagram</h3>
+                    <p>@fad.san</p>
+                </a>
+                <a href="https://github.com/Enixma05" target="_blank" class="contact-card">
+                    <div class="contact-icon">💻</div>
+                    <h3>GitHub</h3>
+                    <p>github.com/Enixma05</p>
+                </a>
+                <a href="www.linkedin.com/in/fadlullah-hasan" target="_blank" class="contact-card">
+                    <div class="contact-icon">💼</div>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/fadlullah-hasan</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Fadlullah Hasan. All rights reserved.</p>
+            <p class="footer-extra">Made with HTML and CSS</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
